@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<a href="#ailesi">Ailesi</a>
+<a href="#kariyer">Kariyeri</a>
+<a href="#goller">Goller & Ödüller</a>
+<a href="#resimler">Resimler</a>
+</nav>
+
+
+<section id="hayati">
+<h2>Hayatı</h2>
+<p>
+Ricardo Andrade Quaresma Bernardo, 26 Eylül 1983 tarihinde Portekiz'in Lizbon şehrinde doğmuştur.
+Küçük yaşlardan itibaren futbola ilgi duymuş ve yeteneği sayesinde kısa sürede dikkat çekmiştir.
+Özellikle çalım yeteneği ve dış ayak vuruşlarıyla tanınır.
+</p>
+</section>
+
+
+<section id="meslek">
+<h2>Mesleği ve Oyun Tarzı</h2>
+<p>
+Ricardo Quaresma profesyonel bir futbolcudur. Sağ kanat mevkisinde oynamıştır.
+En belirgin özelliği "trivela" olarak adlandırılan dış ayakla yaptığı şut ve ortalardır.
+Teknik becerisi, hızı ve bire birdeki başarısı ile tanınır.
+</p>
+</section>
+
+
+<section id="ailesi">
+<h2>Ailesi</h2>
+<p>
+Quaresma'nın ailesi hakkında çok fazla özel bilgi paylaşılmamıştır.
+Ancak ailesinin futbol kariyerinde onu her zaman desteklediği bilinmektedir.
+Kendisi özel hayatını genellikle göz önünde yaşamamayı tercih etmiştir.
+</p>
+</section>
+
+
+<section id="kariyer">
+<h2>Kariyeri ve Oynadığı Takımlar</h2>
+<ul>
+<li>Sporting CP</li>
+<li>FC Barcelona</li>
+<li>FC Porto</li>
+<li>Inter</li>
+<li>Chelsea</li>
+<li>Beşiktaş</li>
+<li>Porto (tekrar)</li>
+</ul>
+<p>
+Quaresma en büyük katkıyı FC Porto ve Beşiktaş formasıyla vermiştir.
+Beşiktaş'ta taraftarların sevgilisi olmuş ve kritik maçlarda attığı gollerle öne çıkmıştır.
+</p>
+</section>
+
+
+<section id="goller">
+<h2>Attığı Goller ve Ödülleri</h2>
+<ul>
+<li>Portekiz Milli Takımı ile Avrupa Şampiyonluğu (EURO 2016)</li>
+<li>Birçok lig ve kupa şampiyonluğu</li>
+<li>Yılın Golü adaylıkları</li>
+</ul>
+<p>
+Attığı estetik ve zor goller sayesinde futbol dünyasında iz bırakan oyuncular arasında yer almıştır.
+</p>
+</section>
+
+
+<section id="resimler">
+<h2>Ricardo Quaresma'dan Görseller</h2>
+<div class="grid">
+<img src="https://via.placeholder.com/400x250?text=Quaresma+1" alt="Ricardo Quaresma" />
+<img src="https://via.placeholder.com/400x250?text=Quaresma+2" alt="Ricardo Quaresma" />
+<img src="https://via.placeholder.com/400x250?text=Quaresma+3" alt="Ricardo Quaresma" />
+</div>
+<p><em>Not: Bu görselleri internetten bulduğun gerçek Quaresma fotoğraflarıyla değiştirebilirsin.</em></p>
+</section>
+
+
+<footer>
+<p>Hazırlayan: ................................ | Tarih Performans Ödevi</p>
+</footer>
+
+
+</body>
+</html>
